@@ -11,12 +11,12 @@ Follow below steps to make Eureka server as a spring boot admin
 
 3. Add below dependencies in bootstrap.yml
 
-   spring:
-      application:
-          name: Eureka-Server
-      cloud:
-          config:
-              uri: ${CONFIG_SERVER_URL:http://localhost:8888}
+      spring:
+         application:
+             name: Eureka-Server
+         cloud:
+             config:
+                 uri: ${CONFIG_SERVER_URL:http://localhost:8888}
 
    4 . Add below dependencies in pom.xml
 
