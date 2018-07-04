@@ -11,26 +11,33 @@ Step 3:
 Create zoo.cfg file under 'zookeeper-x.x.xx/conf/' and paste below 3 line configuration in it and save.
                 
 tickTime=2000
+
 dataDir=/var/lib/zookeeper
+
 clientPort=2181
                 
 Step 4:
 Run server on your local machine
+
 execute below command under folder /bin which is inside your zookeeper unziped folder
 
 zkServer.cmd
+
 zkCli.cmd
 
 Step 5:
 Now you can create zNodes by using below commands
 
 For Create,
+
 create /config/application,{profile_name}/property.name value
 
-For Get
+For Get,
+
 get /config/application,{profile_name}/property.name
 
-For Set
+For Set,
+
 set /config/application,{profile_name}/property.name new_value
                 
 here 'config' is base path for creating configuration & for common configuration you can add under 'config/application,{profile}/'
