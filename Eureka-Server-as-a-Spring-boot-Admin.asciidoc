@@ -31,7 +31,6 @@ Follow below steps to make Eureka server as a spring boot admin
                      <artifactId>spring-boot-admin-server-ui</artifactId>
                      <version>1.5.7</version>
               </dependency>
-              
               <dependency>
                      <groupId>org.springframework.boot</groupId>
                      <artifactId>spring-boot-starter-web</artifactId>
