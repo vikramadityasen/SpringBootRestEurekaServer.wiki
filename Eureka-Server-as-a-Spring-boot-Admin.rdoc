@@ -4,10 +4,10 @@ Follow below steps to make Eureka server as a spring boot admin
 
 2. Add below variable for spring boot admin in application.yml
 
-   * spring:
-*      boot:
-*        admin:
-*           context-path: /admin
+    spring:
+      boot:
+        admin:
+           context-path: /admin
 
 3. Add below dependencies in bootstrap.yml
 
