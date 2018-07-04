@@ -17,6 +17,7 @@ spring:
            uri: ${CONFIG_SERVER_URL:http://localhost:8888}
 
    4 . Add below dependencies in pom.xml
+
              <!-- Spring boot admin start -->
               <dependency>
                      <groupId>de.codecentric</groupId>
