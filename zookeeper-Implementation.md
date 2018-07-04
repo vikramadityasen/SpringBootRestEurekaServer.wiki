@@ -35,15 +35,15 @@ and your service related configuration goes under your service name configuratio
 **Step 6:**
 Required dependency
 
-<dependency>
-<groupId>org.springframework.cloud</groupId>
-<artifactId>spring-cloud-starter-zookeeper-config</artifactId>
-</dependency>
-<dependency>
-<groupId>org.springframework.boot</groupId>
-<artifactId>spring-boot-configuration-processor</artifactId>
-<optional>true</optional>
-</dependency>
+`<dependency>`
+  `<groupId>org.springframework.cloud</groupId>`
+  `<artifactId>spring-cloud-starter-zookeeper-config</artifactId>`
+`</dependency>`
+`<dependency>`
+  `<groupId>org.springframework.boot</groupId>`
+  `<artifactId>spring-boot-configuration-processor</artifactId>`
+  `<optional>true</optional>`
+`</dependency>`
 
 
 And add below properties in bootstrap.properties file under resources folder
