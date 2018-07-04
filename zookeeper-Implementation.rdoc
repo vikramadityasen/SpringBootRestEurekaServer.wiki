@@ -60,14 +60,16 @@ Required dependency
 And add below properties in bootstrap.properties file under resources folder
 
 # The name of the application (microservice)
+
 spring.application.name: your_service_name
 
 # The connection string to for your Zookeeper instance.
+
 spring.cloud.zookeeper.connectString: localhost:2181
 
 # Enable auto refresh ou properties values when the config is changed in Zookeeper
+
 spring.cloud.zookeeper.config.watcher.enabled=true
 
 You can also refer below link  for detailed steps.
-
 https://www.stackextend.com/zookeeper/centralized-configuration-with-apache-zookeeper/
