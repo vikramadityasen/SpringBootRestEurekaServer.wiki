@@ -1,6 +1,6 @@
 Steps to integrate zookeeper in your services
 
-Step 1:
+((*Step 1:*))
 Download zookeeper from the below link
 https://archive.apache.org/dist/zookeeper/stable/
 
