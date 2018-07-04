@@ -1,4 +1,4 @@
-Below steps to provide method level description for swagger
+> Below steps to provide method level description for swagger
 
 1.Import io.swagger.annotations.ApiOperation
 
@@ -19,16 +19,16 @@ please mention port number of your srevice.
 
 Dependencies for swagger are:
 
-<dependency>
-	<groupId>io.springfox</groupId>
-	<artifactId>springfox-swagger2</artifactId>
-	<version>2.6.1</version>
-	<scope>compile</scope>
-</dependency>
-<dependency>
-        <groupId>io.springfox</groupId>
-	<artifactId>springfox-swagger-ui</artifactId>
-	<version>2.6.1</version>
-	<scope>compile</scope>
-</dependency>
+> <dependency>
+> 	<groupId>io.springfox</groupId>
+> 	<artifactId>springfox-swagger2</artifactId>
+> 	<version>2.6.1</version>
+> 	<scope>compile</scope>
+> </dependency>
+> <dependency>
+>         <groupId>io.springfox</groupId>
+> 	<artifactId>springfox-swagger-ui</artifactId>
+> 	<version>2.6.1</version>
+> 	<scope>compile</scope>
+> </dependency>
 
