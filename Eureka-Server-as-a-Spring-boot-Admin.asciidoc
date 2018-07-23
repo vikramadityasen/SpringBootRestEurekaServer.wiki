@@ -5,8 +5,7 @@ Follow below steps to make Eureka server as a spring boot admin
 2. Add below variable for spring boot admin in application.yml
 
 	server:
-	  port: ${PORT:8761}
-	  
+	  port: ${PORT:8761}  
 	eureka:
 	  client:
 		registryFetchIntervalSeconds: 5
@@ -16,11 +15,9 @@ Follow below steps to make Eureka server as a spring boot admin
 		fetch-registry: true
 	  instance:
 		leaseRenewalIntervalInSeconds: 10
-	 
 	management:
 	  security:
 		enabled: false
-
 	spring:
 	  boot:
 	    admin:
